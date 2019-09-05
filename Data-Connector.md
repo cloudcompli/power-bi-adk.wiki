@@ -14,6 +14,16 @@ For example, for the `Program Deficiencies` dataset, you might specify all Const
 
 For simplicity, the data connector also includes a `Construction Deficiencies` dataset that is equivalent to the `Program Deficiencies` one here but does not require a custom parameter.
 
+### Advanced Usage: Very Large Queries
+
+In the event of very large queries that return back an error ("Maximum query limit reached for data set"), you can also specify parameters that increase the maximum query size beyond the default of 20 queries of 1000 records. For `Program Deficiencies` for the  `construction` program, as example, if you exceed this cap, you can increase the records per query and/or the maximum queries:
+
+```
+{"program":"construction", "RecordsPerQuery":2000, "MaxQueries": 50}
+```
+
+**NOTE:** This is not recommended though unless you are actually exceeding the default query size, which is already fairly large, and it may lead to significant resource consumption on your computer, as well as the API possibly throwing back an error in the event that your client is flagged as overburdening the CloudCompli API.
+
 # Datasets
 
 #### `BMPs`
