@@ -1,11 +1,3 @@
-# Setup
-
-To install the custom connector:
-
-1. Download the `CloudCompli.mez` file from the latest [release](https://github.com/cloudcompli/power-bi-adk/releases).
-2. Place this file in `Documents\Power BI Desktop\Custom Connectors`.
-3. Restart PowerBI if it's already open.
-
 # Usage
 
 The Query Parameters field may or may not be filled out depending on the dataset selected. For example, the `BMPs` dataset does not support any parameters, whereas the `Program Deficiencies` requires a `program` option. When specifying options, they must be written in JSON notation.
