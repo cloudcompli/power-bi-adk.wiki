@@ -21,9 +21,141 @@ By convention, all CloudCompli Query Builder API functions accept a first parame
 
 # API Functions
 
+## General
+
 #### `CloudCompli.GetBmps(Connection)`
 
 #### `CloudCompli.GetBmpsTable(Connection)`
+
+#### `CloudCompli.GetConstituents(Connection)`
+
+#### `CloudCompli.GetConstituentsTable(Connection)`
+
+#### `CloudCompli.GetDeficiencyLevels(Connection)`
+
+#### `CloudCompli.GetDeficiencyLevelsTable(Connection)`
+
+#### `CloudCompli.GetLocationTags(Connection)`
+
+#### `CloudCompli.GetLocationTagsTable(Connection)`
+
+#### `CloudCompli.GetPrograms(Connection)`
+
+#### `CloudCompli.GetProgramsTable(Connection)`
+
+#### `CloudCompli.GetProgramDeficiencies(Connection)`
+
+#### `CloudCompli.GetProgramDeficienciesTable(Connection)`
+
+#### `CloudCompli.GetProgramLocations(Connection)`
+
+#### `CloudCompli.GetProgramLocationsTable(Connection)`
+
+#### `CloudCompli.GetReportDefinitions(Connection)`
+
+#### `CloudCompli.GetReportDefinitionsTable(Connection)`
+
+#### `CloudCompli.GetReports(Connection)`
+
+#### `CloudCompli.GetReportsTable(Connection)`
+
+#### `CloudCompli.GetUsers(Connection)`
+
+#### `CloudCompli.GetUsersTable(Connection)`
+
+## Program: Construction
+
+#### `CloudCompli.GetConstructionDeficiencies(Connection, optional options)`
+
+#### `CloudCompli.GetConstructionDeficienciesTable(Connection, optional options)`
+
+#### `CloudCompli.GetConstructionLocations(Connection, optional options)`
+
+#### `CloudCompli.GetConstructionLocationsTable(Connection, optional options)`
+
+## Program: Education
+
+#### `CloudCompli.GetEducationInteractions(Connection, optional options)`
+
+#### `CloudCompli.GetEducationInteractionsTable(Connection, optional options)`
+
+## Program: Enforcements
+
+#### `CloudCompli.GetEnforcementLevels(Connection)`
+
+#### `CloudCompli.GetEnforcementLevelsTable(Connection)`
+
+#### `CloudCompli.GetEnforcements(Connection, optional options)`
+
+#### `CloudCompli.GetEnforcementsTable(Connection, optional options)`
+
+## Program: Flow
+
+#### `CloudCompli.GetFlowMeters(Connection)`
+
+#### `CloudCompli.GetFlowMetersTable(Connection)`
+
+#### `CloudCompli.GetFlowRecords(Connection, optional options)`
+
+#### `CloudCompli.GetFlowRecordsTable(Connection, optional options)`
+
+## Program: Industrial
+
+#### `CloudCompli.GetIndustrialDeficiencies(Connection, optional options)`
+
+#### `CloudCompli.GetIndustrialDeficienciesTable(Connection, optional options)`
+
+#### `CloudCompli.GetIndustrialLocations(Connection, optional options)`
+
+#### `CloudCompli.GetIndustrialLocationsTable(Connection, optional options)`
+
+## Program: Investigations
+
+#### `CloudCompli.GetInvestigations(Connection, optional options)`
+
+#### `CloudCompli.GetInvestigationsTable(Connection, optional options)`
+
+## Program: Monitoring
+
+#### `CloudCompli.GetMonitoringLocations(Connection)`
+
+#### `CloudCompli.GetMonitoringLocationsTable(Connection)`
+
+#### `CloudCompli.GetMonitoringRecords(Connection, optional options)`
+
+#### `CloudCompli.GetMonitoringRecordsTable(Connection, optional options)`
+
+## Program: Municipal Field Activities
+
+#### `CloudCompli.GetMunicipalFieldActivityDeficiencies(Connection, optional options)`
+
+#### `CloudCompli.GetMunicipalFieldActivityDeficienciesTable(Connection, optional options)`
+
+#### `CloudCompli.GetMunicipalFieldActivityLocations(Connection, optional options)`
+
+#### `CloudCompli.GetMunicipalFieldActivityLocationsTable(Connection, optional options)`
+
+## Program: Municipal Fixed Assets
+
+#### `CloudCompli.GetMunicipalFixedAssetDeficiencies(Connection, optional options)`
+
+#### `CloudCompli.GetMunicipalFixedAssetDeficienciesTable(Connection, optional options)`
+
+#### `CloudCompli.GetMunicipalFixedAssetLocations(Connection, optional options)`
+
+#### `CloudCompli.GetMunicipalFixedAssetLocationsTable(Connection, optional options)`
+
+## Program: Post-Construction
+
+#### `CloudCompli.GetPostconstructionDeficiencies(Connection, optional options)`;
+
+#### `CloudCompli.GetPostconstructionDeficienciesTable(Connection, optional options)`
+
+#### `CloudCompli.GetPostconstructionLocations(Connection, optional options)`
+
+#### `CloudCompli.GetPostconstructionLocationsTable(Connection, optional options)`
+
+## Program: California State Water Board
 
 #### `CloudCompli.GetCaswrcbIndustrialFacilities(Connection, optional options)`
 
@@ -65,113 +197,7 @@ By convention, all CloudCompli Query Builder API functions accept a first parame
 
 #### `CloudCompli.GetCaswrcbWastewaterFacilityPermitsReclamationCodes(Connection)`
 
-#### `CloudCompli.GetConstituents(Connection)`
-
-#### `CloudCompli.GetConstituentsTable(Connection)`
-
-#### `CloudCompli.GetConstructionDeficiencies(Connection, optional options)`
-
-#### `CloudCompli.GetConstructionDeficienciesTable(Connection, optional options)`
-
-#### `CloudCompli.GetConstructionLocations(Connection, optional options)`
-
-#### `CloudCompli.GetConstructionLocationsTable(Connection, optional options)`
-
-#### `CloudCompli.GetDeficiencyLevels(Connection)`
-
-#### `CloudCompli.GetDeficiencyLevelsTable(Connection)`
-
-#### `CloudCompli.GetEducationInteractions(Connection, optional options)`
-
-#### `CloudCompli.GetEducationInteractionsTable(Connection, optional options)`
-
-#### `CloudCompli.GetEnforcementLevels(Connection)`
-
-#### `CloudCompli.GetEnforcementLevelsTable(Connection)`
-
-#### `CloudCompli.GetEnforcements(Connection, optional options)`
-
-#### `CloudCompli.GetEnforcementsTable(Connection, optional options)`
-
-#### `CloudCompli.GetFlowMeters(Connection)`
-
-#### `CloudCompli.GetFlowMetersTable(Connection)`
-
-#### `CloudCompli.GetFlowRecords(Connection, optional options)`
-
-#### `CloudCompli.GetFlowRecordsTable(Connection, optional options)`
-
-#### `CloudCompli.GetIndustrialDeficiencies(Connection, optional options)`
-
-#### `CloudCompli.GetIndustrialDeficienciesTable(Connection, optional options)`
-
-#### `CloudCompli.GetIndustrialLocations(Connection, optional options)`
-
-#### `CloudCompli.GetIndustrialLocationsTable(Connection, optional options)`
-
-#### `CloudCompli.GetInvestigations(Connection, optional options)`
-
-#### `CloudCompli.GetInvestigationsTable(Connection, optional options)`
-
-#### `CloudCompli.GetLocationTags(Connection)`
-
-#### `CloudCompli.GetLocationTagsTable(Connection)`
-
-#### `CloudCompli.GetMonitoringLocations(Connection)`
-
-#### `CloudCompli.GetMonitoringLocationsTable(Connection)`
-
-#### `CloudCompli.GetMonitoringRecords(Connection, optional options)`
-
-#### `CloudCompli.GetMonitoringRecordsTable(Connection, optional options)`
-
-#### `CloudCompli.GetMunicipalFixedAssetDeficiencies(Connection, optional options)`
-
-#### `CloudCompli.GetMunicipalFixedAssetDeficienciesTable(Connection, optional options)`
-
-#### `CloudCompli.GetMunicipalFixedAssetLocations(Connection, optional options)`
-
-#### `CloudCompli.GetMunicipalFixedAssetLocationsTable(Connection, optional options)`
-
-#### `CloudCompli.GetMunicipalFieldActivityDeficiencies(Connection, optional options)`
-
-#### `CloudCompli.GetMunicipalFieldActivityDeficienciesTable(Connection, optional options)`
-
-#### `CloudCompli.GetMunicipalFieldActivityLocations(Connection, optional options)`
-
-#### `CloudCompli.GetMunicipalFieldActivityLocationsTable(Connection, optional options)`
-
-#### `CloudCompli.GetPostconstructionDeficiencies(Connection, optional options)`;
-
-#### `CloudCompli.GetPostconstructionDeficienciesTable(Connection, optional options)`
-
-#### `CloudCompli.GetPostconstructionLocations(Connection, optional options)`
-
-#### `CloudCompli.GetPostconstructionLocationsTable(Connection, optional options)`
-
-#### `CloudCompli.GetPrograms(Connection)`
-
-#### `CloudCompli.GetProgramsTable(Connection)`
-
-#### `CloudCompli.GetProgramDeficiencies(Connection)`
-
-#### `CloudCompli.GetProgramDeficienciesTable(Connection)`
-
-#### `CloudCompli.GetProgramLocations(Connection)`
-
-#### `CloudCompli.GetProgramLocationsTable(Connection)`
-
-#### `CloudCompli.GetReportDefinitions(Connection)`
-
-#### `CloudCompli.GetReportDefinitionsTable(Connection)`
-
-#### `CloudCompli.GetReports(Connection)`
-
-#### `CloudCompli.GetReportsTable(Connection)`
-
-#### `CloudCompli.GetUsers(Connection)`
-
-#### `CloudCompli.GetUsersTable(Connection)`
+## Program: Weather Hydstra
 
 #### `CloudCompli.GetWeatherHydstraObsStations(Connection)`
 
