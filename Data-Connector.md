@@ -2,6 +2,18 @@
 
 TODO
 
+# Usage
+
+The Query Parameters field may or may not be filled out depending on the dataset selected. For example, the `BMPs` dataset does not support any parameters, whereas the `Program Deficiencies` requires a `program` option. When specifying options, they must be written in JSON notation.
+
+For example, for the `Program Deficiencies` dataset, you might specify all Construction deficiencies with the query parameter:
+
+```
+{"program":"construction"}
+```
+
+For simplicity, the data connector also includes a `Construction Deficiencies` dataset that is equivalent to the `Program Deficiencies` one here but does not require a custom parameter.
+
 # Datasets
 
 #### `BMPs`
