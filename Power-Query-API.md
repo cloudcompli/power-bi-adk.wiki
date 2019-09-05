@@ -1,5 +1,13 @@
 # Setup
 
+To install the custom connector:
+
+1. Download the `CloudCompli.mez` file from the latest [release](https://github.com/cloudcompli/power-bi-adk/releases).
+2. Place this file in `Documents\Power BI Desktop\Custom Connectors`.
+3. Restart PowerBI if it's already open.
+
+# Connection Configuration
+
 The first step is to define a connection query object. The `Instance` is the URL of your instance, ignoring `https://` and not including anything after the `/`. For example, if your dashboard is located at `https://example.compli.cloud/dashboard`, then your instance would be `example.compli.cloud`. The `Token` is a token for your API Client as configured in `Admin > App Settings > API Clients`.
 
 #### Query: `Connection`
