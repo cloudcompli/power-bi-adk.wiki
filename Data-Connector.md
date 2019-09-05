@@ -6,6 +6,10 @@ TODO
 
 #### `BMPs`
 
+* **Properties:**
+  * *None*
+* **Returns:** Table of all BMP types
+
 #### `CASWRCB Industrial Facilities`
 
 #### `CASWRCB Industrial Facilities - Counties`
@@ -83,6 +87,13 @@ TODO
 #### `Programs`
 
 #### `Program Deficiencies`
+
+* **Properties:**
+  * **[REQUIRED]** `program` (string) from the `key` in the `Programs` dataset
+  * **[OPTIONAL]** `MaxQueries` (int)
+  * **[OPTIONAL]** `RecordsPerQuery` (int)
+  * **[OPTIONAL]** `ErrorOnAdditionalRecords` (boolean)
+* **Returns:** Table of all deficiencies
 
 #### `Program Locations`
 
