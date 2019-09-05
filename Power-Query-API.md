@@ -197,7 +197,7 @@ By convention, all CloudCompli Query Builder API functions accept a first parame
 
 #### `CloudCompli.GetCaswrcbWastewaterFacilityPermitsReclamationCodes(Connection)`
 
-## Program: Weather Hydstra
+## Program: Weather
 
 #### `CloudCompli.GetWeatherHydstraObsStations(Connection)`
 
